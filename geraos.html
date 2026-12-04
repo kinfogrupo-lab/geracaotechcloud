@@ -1,0 +1,129 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GeraOS: ordens de serviço para assistência técnica, sem mensalidade | Geração Tech</title>
+<meta name="description" content="GeraOS: programa simples de ordens de serviço para assistência técnica. Roda no computador, sem internet. Pagamento único de R$ 67, sem mensalidade.">
+<link rel="canonical" href="https://geracaotechcloud.com.br/geraos.html">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Sora:wght@600;700;800&display=swap">
+<style>
+:root{--bg:#070d16;--bg2:#0d1726;--card:#101c2e;--line:#1e3048;--tx:#e8f0fa;--mut:#8fa4bd;--ac:#0ea5e9;--ac2:#38bdf8;--ok:#22c55e;--warn:#f59e0b}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:16px/1.55 Manrope,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}img{max-width:100%;height:auto;display:block}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:Sora,Manrope,sans-serif;text-wrap:balance;line-height:1.15}
+.top{position:sticky;top:0;z-index:10;background:#070d16ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:76px;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;font-family:Sora;font-weight:700;font-size:15px;line-height:1.2}.brand small{display:block;color:var(--mut);font:600 12px Manrope}
+.top img{height:56px;width:auto}.top nav{display:flex;gap:18px;font-size:14px;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:800;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--ac);color:#04121e}.btn.p:hover{background:var(--ac2)}
+.btn.o{border-color:var(--line);color:var(--tx)}.btn.o:hover{border-color:var(--ac)}
+.btn.s{padding:9px 16px;font-size:14px;white-space:nowrap}
+.acts{display:flex;gap:8px;align-items:center}
+@media(max-width:480px){.brand span{display:none}.brand small{display:none}.top img{height:44px}.btn.s{padding:8px 11px;font-size:13px}}
+.hero{padding:48px 0 24px;background:radial-gradient(900px 400px at 80% -10%,#0ea5e92e,transparent)}
+.hero .g{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:center}
+.tag{display:inline-block;background:#0ea5e91f;color:var(--ac2);font-weight:800;font-size:13px;padding:5px 12px;border-radius:99px;margin-bottom:14px}
+.hero h1{font-size:clamp(28px,5vw,46px);margin-bottom:14px}
+.hero p.lead{color:var(--mut);font-size:18px;max-width:52ch;margin-bottom:22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero small{display:block;margin-top:12px;color:var(--mut)}
+.vid{width:100%;height:auto;aspect-ratio:16/9;border-radius:16px;border:1px solid var(--line);background:#0a1220;display:block}
+@media(min-width:900px){.hero .g{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
+section{padding:56px 0}section.alt{background:var(--bg2)}
+.sec h2{font-size:clamp(24px,4vw,34px);text-align:center;margin-bottom:8px}
+.sec .sub{text-align:center;color:var(--mut);max-width:60ch;margin:0 auto 32px}
+.feat{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.feat div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.feat b{display:block;font-family:Sora;margin-bottom:6px}.feat span{color:var(--mut);font-size:15px}
+.shots{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.shots figure{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shots figcaption{padding:12px 16px;font-size:14px;color:var(--mut)}
+.shots figure img{width:100%}
+.tabs{display:flex;justify-content:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:5px;width:max-content;max-width:100%;margin:0 auto 28px}
+.tabs button{background:none;border:0;color:var(--mut);font:800 15px Manrope;padding:10px 22px;border-radius:8px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ac);color:#04121e}
+.tabs em{font-style:normal;font-size:11px;background:var(--ok);color:#052e16;border-radius:99px;padding:2px 7px;margin-left:6px}
+.plans{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,300px));justify-content:center;margin:0 auto;align-items:stretch}
+@media(max-width:620px){.plans{grid-template-columns:minmax(0,340px)}}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:14px;position:relative}
+.plan.hot{border-color:var(--ac);box-shadow:0 0 0 1px var(--ac),0 20px 50px #0ea5e91f}
+.plan .ban{position:absolute;top:-13px;left:22px;background:var(--warn);color:#2b1700;font-weight:800;font-size:12px;padding:4px 12px;border-radius:99px}
+.plan h3{font-size:18px}.plan .pr{font-family:Sora;font-size:34px;font-weight:800}
+.plan .pr small{font-size:15px;color:var(--mut);font-family:Manrope;font-weight:600}
+.plan .old{color:var(--mut);text-decoration:line-through;font-size:14px;min-height:20px}
+.plan .tot{font-size:14px;color:var(--mut);border-top:1px solid var(--line);padding-top:12px}.plan .tot b{color:var(--tx)}
+.plan ul{list-style:none;padding:0;display:grid;gap:8px;font-size:15px}
+.plan li:before{content:"✓";color:var(--ok);font-weight:800;margin-right:8px}
+.plan .more{font-size:14px;color:var(--ac2);font-weight:800;text-align:left;background:none;border:0;cursor:pointer;padding:0;font-family:inherit}
+.plan .extra{display:none}.plan .extra.on{display:grid}
+.plan .btn{width:100%}
+.plan .btn.p{animation:pisca 1.4s ease-in-out infinite}
+@keyframes pisca{0%,100%{box-shadow:0 0 0 0 #0ea5e9aa;transform:scale(1)}50%{box-shadow:0 0 0 12px #0ea5e900,0 0 22px #38bdf8;transform:scale(1.03);background:var(--ac2)}}
+@media(prefers-reduced-motion:reduce){.plan .btn.p{animation:none}}.plan.custom{background:transparent;border-style:dashed}
+.note{text-align:center;color:var(--mut);font-size:14px;margin-top:22px}
+.faq{max-width:760px;margin:0 auto;display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+summary{cursor:pointer;font-weight:800;list-style:none}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--ac2)}details[open] summary:after{content:"–"}
+details p{color:var(--mut);margin-top:10px}
+.hl{color:var(--ac2)}.quote{text-align:center;font:700 clamp(20px,3vw,28px) Sora;max-width:30ch;margin:34px auto 0;text-wrap:balance}
+.checks{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.checks div{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.checks i{color:var(--ok);font-style:normal;font-weight:800}.checks b{display:block;font-family:Sora;margin-bottom:4px}.checks span{color:var(--mut);font-size:15px}
+.gar{max-width:720px;margin:36px auto 0;text-align:center;background:linear-gradient(135deg,#0ea5e91a,transparent);border:1px solid var(--line);border-radius:16px;padding:22px}.gar b{font-family:Sora;display:block;margin-bottom:6px}.gar span{color:var(--mut)}
+.esp{display:grid;gap:22px;grid-template-columns:minmax(0,1fr);align-items:center;max-width:860px;margin:0 auto}.esp .tag{margin-bottom:10px}.esp p{color:var(--mut);margin:10px 0 18px}
+.promo{max-width:620px;margin:18px auto 0;text-align:center;font-size:14px;color:var(--mut)}.promo a{color:var(--warn);font-weight:800}
+.fin{text-align:center}.fin h2{margin-bottom:12px}.fin p{color:var(--mut);margin-bottom:22px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:14px;text-align:center}
+footer img{margin:0 auto 10px}
+.wa{position:fixed;right:16px;bottom:16px;background:#25d366;color:#04210f;font-weight:800;padding:12px 18px;border-radius:99px;box-shadow:0 8px 24px #0006;z-index:20}
+:focus-visible{outline:2px solid var(--ac2);outline-offset:2px}
+@media(max-width:640px){.top nav{display:none}}
+
+.price{font:800 clamp(40px,8vw,60px) Sora;line-height:1}.price small{font:600 16px Manrope;color:var(--mut)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;max-width:460px}
+.box ul{list-style:none;padding:0;display:grid;gap:8px;margin:16px 0 20px}.box li:before{content:"✓";color:var(--ok);font-weight:800;margin-right:8px}
+.box .btn{width:100%}
+.vbox{justify-self:center;width:100%;max-width:310px;text-align:center}.vbox video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#070d16;border-radius:18px;border:1px solid var(--line);box-shadow:0 18px 50px #0ea5e933;display:block}.vbox span{display:block;margin-top:10px;color:var(--mut);font-size:14px;font-weight:600}</style><!-- Meta Pixel --><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src='https://connect.facebook.net/en_US/fbevents.js';s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script');fbq('init','1566241344728350');fbq('track','PageView');</script><noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1566241344728350&ev=PageView&noscript=1"/></noscript>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18090804606"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','AW-18090804606');</script>
+<style>
+/* ícones de redes sociais no rodapé — herdam a cor do rodapé de cada página */
+.redes{display:flex!important;position:static!important;float:none;inset:auto;width:auto;max-width:none;background:none;box-shadow:none;border:0;padding:0;z-index:auto;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin:18px 0 0}
+.redes a{display:inline-flex;width:44px;height:44px;border-radius:50%;align-items:center;justify-content:center;color:inherit;border:1px solid currentColor;opacity:.65;transition:opacity .15s}
+.redes a:hover{opacity:1}
+.redes a:focus-visible{outline:2px solid currentColor;outline-offset:2px;opacity:1}
+.redes svg{width:21px;height:21px;fill:currentColor;display:block}
+@media (max-width:640px){.redes{margin-bottom:84px}}
+</style>
+<style>.shots figure img{height:auto}.shots{align-items:start}.nao{max-width:760px;margin:0 auto}.nao ul{list-style:none;padding:0;display:grid;gap:10px}.nao li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 16px}.nao li:before{content:"✕";color:var(--warn);font-weight:800;margin-right:10px}</style>
+</head><body>
+<header class="top"><div class="w"><a class="brand" href="https://geracaotechcloud.com.br/"><img src="ativos/produtos/geraos-logo.png" alt="Geração Tech"><span>Geração Tech<small>Soluções Digitais</small></span></a>
+<nav><a href="#recursos">O que faz</a><a href="#telas">Telas</a><a href="#duvidas">Dúvidas</a></nav>
+<div class="acts"><a class="btn p s" href="https://pay.hotmart.com/F108798139V" target="_blank" rel="noopener">Comprar</a></div></div></header>
+<section class="hero"><div class="w"><div class="g">
+<div><span class="tag">Para assistência técnica</span>
+<h1>Suas ordens de serviço organizadas, <span class="hl">sem mensalidade</span></h1>
+<p class="lead">O GeraOS é um programa simples para registrar aparelhos, fazer orçamentos e acompanhar o caixa. Roda no computador, sem internet e sem login.</p>
+<div class="cta"><a class="btn p" href="https://pay.hotmart.com/F108798139V" target="_blank" rel="noopener">Comprar por R$ 67</a><a class="btn o" href="https://wa.me/554198069934?text=Quero%20saber%20mais%20do%20GeraOS" target="_blank" rel="noopener">Tirar dúvidas no WhatsApp</a></div>
+<small>Pagamento único. Compra e entrega pela Hotmart. Só o WhatsApp precisa de internet.</small></div>
+<div class="vbox"><video controls playsinline preload="metadata" poster="ativos/produtos/poster-geraos.jpg" aria-label="Vídeo: conheça o GeraOS"><source src="ativos/produtos/tutorial-geraos.mp4" type="video/mp4"></video><span>Conheça em menos de 40 segundos</span></div>
+</div></div></section>
+<section class="sec alt" id="recursos"><div class="w"><h2>O que o GeraOS faz</h2><p class="sub">As funções, uma por uma.</p><div class="feat"><div><b>Ordem de serviço numerada</b><span>Cliente, aparelho, marca e modelo, número de série ou IMEI, defeito, acessórios deixados e estado na entrada.</span></div><div><b>Situação de cada aparelho</b><span>Recebida, em análise, aguardando aprovação, em conserto, aguardando peça, pronta, entregue ou cancelada.</span></div><div><b>Valores</b><span>Serviço, peças, desconto, total, quanto já foi recebido e quanto falta.</span></div><div><b>Datas e garantia</b><span>Entrada, previsão, entrega, aviso de atraso e prazo de garantia contado a partir da entrega.</span></div><div><b>Orçamento e via da OS</b><span>Com os dados da sua empresa, suas condições e linhas para assinatura. Imprima ou salve em PDF. Sem valor fiscal.</span></div><div><b>Mensagem pronta no WhatsApp</b><span>O texto muda conforme a situação. Você confere, abre o WhatsApp e toca em enviar. Precisa de internet.</span></div><div><b>Clientes e histórico</b><span>Cadastro com telefone, CPF ou CNPJ e endereço, e todas as ordens de cada cliente.</span></div><div><b>Busca e filtros</b><span>Encontre por cliente, telefone, número da OS, aparelho ou número de série, ou filtre pela situação.</span></div><div><b>Tela inicial</b><span>Ordens em aberto, atrasadas, aguardando aprovação, prontas para retirar e saldo do mês.</span></div><div><b>Caixa</b><span>Entradas e saídas com forma de pagamento, recebimento ligado à OS, resultado do mês e saldo geral.</span></div><div><b>Dados da empresa</b><span>Nome, CNPJ ou CPF, telefone, endereço, garantia padrão, validade do orçamento e condições impressas.</span></div><div><b>Backup</b><span>Baixe uma cópia, restaure quando precisar e receba um lembrete para não esquecer.</span></div></div></div></section>
+<section class="sec" id="telas"><div class="w"><h2>Veja as telas</h2><p class="sub">Telas reais do programa, com nomes e valores fictícios.</p><div class="shots"><figure><a href="ativos/produtos/geraos-inicio.jpg" target="_blank"><img src="ativos/produtos/geraos-inicio.jpg" width="1200" height="675" loading="lazy" alt="Início: ordens em aberto, aguardando aprovação, prontas e saldo do mês."></a><figcaption>Início: ordens em aberto, aguardando aprovação, prontas e saldo do mês.</figcaption></figure><figure><a href="ativos/produtos/geraos-novaos.jpg" target="_blank"><img src="ativos/produtos/geraos-novaos.jpg" width="1200" height="675" loading="lazy" alt="Nova ordem de serviço: cliente, aparelho, defeito, acessórios e valores."></a><figcaption>Nova ordem de serviço: cliente, aparelho, defeito, acessórios e valores.</figcaption></figure><figure><a href="ativos/produtos/geraos-os.jpg" target="_blank"><img src="ativos/produtos/geraos-os.jpg" width="1200" height="675" loading="lazy" alt="Dentro da ordem: situação, documentos, WhatsApp e recebimento."></a><figcaption>Dentro da ordem: situação, documentos, WhatsApp e recebimento.</figcaption></figure><figure><a href="ativos/produtos/geraos-orcamento_doc.jpg" target="_blank"><img src="ativos/produtos/geraos-orcamento_doc.jpg" width="1200" height="1520" loading="lazy" alt="Orçamento pronto para imprimir ou salvar em PDF."></a><figcaption>Orçamento pronto para imprimir ou salvar em PDF.</figcaption></figure><figure><a href="ativos/produtos/geraos-zap.jpg" target="_blank"><img src="ativos/produtos/geraos-zap.jpg" width="1200" height="675" loading="lazy" alt="Mensagem de WhatsApp pronta. Você confere e envia."></a><figcaption>Mensagem de WhatsApp pronta. Você confere e envia.</figcaption></figure><figure><a href="ativos/produtos/geraos-caixa.jpg" target="_blank"><img src="ativos/produtos/geraos-caixa.jpg" width="1200" height="675" loading="lazy" alt="Caixa: entradas, saídas e resultado do mês."></a><figcaption>Caixa: entradas, saídas e resultado do mês.</figcaption></figure></div></div></section>
+<section class="sec alt"><div class="w"><h2>Como começar</h2><p class="sub">Sem instalar programa e sem criar conta.</p><div class="checks">
+<div><i>1</i><span><b>Abra o arquivo</b>Guarde o GeraOS.html em uma pasta fixa e dê dois cliques. Ele já abre com um exemplo marcado, que você pode apagar.</span></div>
+<div><i>2</i><span><b>Preencha sua empresa</b>Esses dados saem no orçamento, na via da OS e nas mensagens.</span></div>
+<div><i>3</i><span><b>Abra a primeira OS</b>E no fim do dia baixe o backup.</span></div></div></div></section>
+<section class="sec" id="nao"><div class="w nao"><h2>O que o GeraOS não faz</h2><p class="sub">Para você comprar sabendo.</p><ul><li>Não tem nuvem, login nem senha. Quem usar o computador consegue ver os dados.</li><li>Não envia WhatsApp sozinho.</li><li>Não emite nota fiscal. Os documentos não têm valor fiscal.</li><li>Não controla estoque.</li><li>Não atende vários usuários ao mesmo tempo e não sincroniza entre aparelhos.</li><li>Não foi preparado para celular: use no computador.</li></ul>
+<div class="gar"><b>Precisa de mais? O completo é o sistema na nuvem</b><span>Com acesso online, controle de estoque, backup diário e nota fiscal no plano Completo. <a class="hl" href="https://geracaotechcloud.com.br/assistencia.html">Conhecer o sistema na nuvem</a></span></div></div></section>
+<section class="sec alt" id="requisitos"><div class="w"><h2>Requisitos</h2><p class="sub">Confira antes de comprar.</p><div class="feat"><div><b>Computador</b><span>Computador de mesa ou notebook.</span></div><div><b>Navegador atualizado</b><span>Chrome, Edge, Firefox ou Safari. Use sempre o mesmo navegador.</span></div><div><b>Para o WhatsApp</b><span>Internet e o WhatsApp conectado no computador.</span></div><div><b>Para papel</b><span>Impressora, se quiser imprimir. Para PDF não precisa.</span></div></div></div></section>
+<section class="sec" id="recebe"><div class="w"><h2>O que você recebe</h2><div class="box" style="margin:24px auto 0"><div class="price">R$ 67 <small>pagamento único</small></div><ul><li>O programa GeraOS (arquivo .html)</li><li>Manual em PDF e guia rápido</li><li>Sem mensalidade e sem login</li></ul><a class="btn p" href="https://pay.hotmart.com/F108798139V" target="_blank" rel="noopener">Comprar o GeraOS</a></div></div></section>
+<section class="sec alt" id="duvidas"><div class="w"><h2>Perguntas frequentes</h2><p class="sub">Ficou com dúvida antes de comprar? Chame no WhatsApp.</p><div class="faq"><details><summary>Tem mensalidade?</summary><p>Não. O GeraOS é pagamento único de R$ 67.</p></details><details><summary>Precisa de internet?</summary><p>Para usar o programa, não. Só para comprar, baixar e abrir o WhatsApp.</p></details><details><summary>Funciona no celular?</summary><p>O GeraOS é vendido para uso no computador. Não prometemos funcionamento no celular.</p></details><details><summary>Como recebo?</summary><p>A compra é feita na Hotmart, e o arquivo é entregue por lá depois que o pagamento é confirmado.</p></details><details><summary>Onde ficam os meus dados?</summary><p>No navegador do seu computador. Se os dados do navegador forem apagados, ou o computador for formatado ou perdido, eles se perdem. Por isso, baixe o backup com frequência.</p></details><details><summary>Posso trocar de computador?</summary><p>Sim: baixe o backup no antigo e restaure no novo.</p></details><details><summary>É o mesmo que o sistema online?</summary><p>Não. O GeraOS é a opção simples, sem mensalidade. O completo é o nosso <a class="hl" href="https://geracaotechcloud.com.br/assistencia.html">sistema na nuvem para assistência técnica</a>.</p></details></div></div></section>
+<section class="fin"><div class="w"><h2>Comece a organizar suas ordens de serviço</h2><p>R$ 67 uma vez, sem mensalidade.</p><div class="cta" style="justify-content:center"><a class="btn p" href="https://pay.hotmart.com/F108798139V" target="_blank" rel="noopener">Comprar o GeraOS</a><a class="btn o" href="https://wa.me/554198069934?text=Quero%20saber%20mais%20do%20GeraOS" target="_blank" rel="noopener">Falar no WhatsApp</a></div></div></section>
+<footer><div class="w"><img src="ativos/produtos/geraos-logo.png" alt="Geração Tech" style="height:64px"><div>Geração Tech Soluções Digitais · <a href="https://geracaotechcloud.com.br/">geracaotechcloud.com.br</a> · geracaotechcloud@gmail.com</div></div>
+<nav class="redes" aria-label="Redes sociais da Geração Tech">
+<a href="https://wa.me/554198069934" target="_blank" rel="noopener" aria-label="WhatsApp da Geração Tech" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+<a href="https://instagram.com/ginfotecn" target="_blank" rel="noopener" aria-label="Instagram da Geração Tech" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.719-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg></a>
+<a href="https://www.youtube.com/@Gera%C3%A7%C3%A3oTechSolu%C3%A7%C3%B5es" target="_blank" rel="noopener" aria-label="YouTube da Geração Tech" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+</nav>
+</footer>
+<a class="wa" href="https://wa.me/554198069934?text=Quero%20saber%20mais%20do%20GeraOS" target="_blank" rel="noopener">WhatsApp</a>
+</body></html>
