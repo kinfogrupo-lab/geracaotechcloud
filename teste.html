@@ -26,6 +26,7 @@
   ul.check li::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
   .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
   label{display:block;font-size:.85rem;color:var(--muted);margin:14px 0 6px}
+  #lTipo[hidden],#tipoAssistencia[hidden]{display:none}
   input,select{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#0b1220;color:var(--text);font:inherit}
   input:focus,select:focus{outline:2px solid rgba(14,165,233,.5);border-color:var(--blue)}
   button{margin-top:20px;width:100%;padding:14px;border:0;border-radius:10px;background:var(--blue);color:#021726;font:inherit;font-weight:800;cursor:pointer}
@@ -147,6 +148,15 @@ fbq('init','1566241344728350');fbq('track','PageView');
         <option value="barbearia">Barbearia</option>
         <option value="salao">Salão de beleza</option>
       </select>
+      <label for="tipoAssistencia" id="lTipo" hidden>Qual é o tipo de assistência?</label>
+      <select id="tipoAssistencia" name="tipoAssistencia" hidden>
+        <option value="" disabled selected>Escolha o tipo</option>
+        <option value="celular">Celular e eletrônicos</option>
+        <option value="informatica">Informática</option>
+        <option value="eletrodomestico">Eletrodomésticos</option>
+        <option value="carro">Oficina de carros</option>
+        <option value="moto">Oficina de motos</option>
+      </select>
       <label for="osMes" id="lOs">Quantas ordens de serviço você faz por mês? (opcional)</label>
       <select id="osMes" name="osMes">
         <option value="">Prefiro não responder</option>
@@ -266,6 +276,9 @@ fbq('init','1566241344728350');fbq('track','PageView');
     var c=document.getElementById('cap-cad'); if(c) c.textContent=bel?'Veja em 1 minuto como criar o seu acesso e começar o teste.':'Veja em 1 minuto: do cadastro à sua primeira ordem de serviço.';
   }
   f.segmento.addEventListener('change',perguntas); perguntas();
+  // Tipo de assistência: só aparece para assistência técnica; o sistema já entra configurado.
+  function tipoAssist(){ var on=f.segmento.value==='assistencia'; document.getElementById('lTipo').hidden=!on; f.tipoAssistencia.hidden=!on; }
+  f.segmento.addEventListener('change',tipoAssist); tipoAssist();
   function show(t,c,h){m.hidden=false;m.className='msg '+c;if(h){m.innerHTML=h;}else{m.textContent=t;}}
   var WA='https://wa.me/554198069934?text=Fiz%20o%20cadastro%20do%20teste%20gr%C3%A1tis%20e%20n%C3%A3o%20recebi%20o%20acesso';
   function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -371,8 +384,9 @@ fbq('init','1566241344728350');fbq('track','PageView');
 var cp=''; try{var q2=new URLSearchParams(location.search);cp=q2.get('campanha')||[q2.get('utm_campaign'),q2.get('utm_term'),q2.get('utm_content')].filter(Boolean).join(' | ')||sessionStorage.getItem('gt-camp')||'';}catch(e){}
     var ck=''; try{var mc=document.cookie.match(/(?:^|; )_ga=([^;]+)/); ck=mc?mc[1]:'';}catch(e){}
     var cl=cliqueAnuncio();
-    var d={gaClientId:ck,empresa:f.empresa.value.trim(),nome:f.nome.value.trim(),email:f.email.value.trim(),whatsapp:f.whatsapp.value.trim(),segmento:f.segmento.value,website:f.website.value,origem:og,campanha:cp,osMes:f.osMes.value,usaHoje:f.usaHoje.value,dicasEmail:f.dicasEmail.checked,dicasWhatsapp:f.dicasWhatsapp.checked,gclid:cl.gclid||'',gbraid:cl.gbraid||'',wbraid:cl.wbraid||'',utmSource:cl.utm_source||'',utmMedium:cl.utm_medium||''};
+    var d={gaClientId:ck,empresa:f.empresa.value.trim(),nome:f.nome.value.trim(),email:f.email.value.trim(),whatsapp:f.whatsapp.value.trim(),segmento:f.segmento.value,tipoAssistencia:f.segmento.value==='assistencia'?f.tipoAssistencia.value:'',website:f.website.value,origem:og,campanha:cp,osMes:f.osMes.value,usaHoje:f.usaHoje.value,dicasEmail:f.dicasEmail.checked,dicasWhatsapp:f.dicasWhatsapp.checked,gclid:cl.gclid||'',gbraid:cl.gbraid||'',wbraid:cl.wbraid||'',utmSource:cl.utm_source||'',utmMedium:cl.utm_medium||''};
     if(!d.segmento) return bad('segmento','Escolha o tipo de negócio: assistência técnica, barbearia ou salão.');
+    if(d.segmento==='assistencia'&&!d.tipoAssistencia) return bad('tipoAssistencia','Escolha o tipo de assistência.');
     if(d.empresa.length<2) return bad('empresa','Falta preencher o campo "Nome da empresa" (logo acima, na lista).');
     if(d.nome.length<2) return bad('nome','Falta preencher o campo "Nome" (o primeiro da lista).');
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)) return bad('email','Informe um e-mail válido: ele será o seu login para entrar no sistema.');
