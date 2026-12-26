@@ -6,20 +6,34 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Abrindo o WhatsApp | Geração Tech</title>
+<title>Veja o sistema funcionando | Geração Tech</title>
 <style>
-  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background: #0b1220; color: #fff; text-align: center; }
-  main { padding: 24px; max-width: 360px; }
-  a { display: inline-block; margin-top: 20px; background: #25d366; color: #06210f; font-weight: 700; padding: 16px 28px; border-radius: 12px; text-decoration: none; font-size: 18px; }
+  :root { --fundo:#0b1220; --texto:#f3f6fb; --suave:#a9b6cc; --verde:#25d366; --verde-escuro:#06210f; --linha:#24324d; }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; background:var(--fundo); color:var(--texto); font-family:-apple-system,"Segoe UI",Roboto,sans-serif; display:flex; justify-content:center; }
+  main { width:100%; max-width:460px; padding:28px 20px 40px; }
+  .marca { font-size:14px; letter-spacing:.08em; text-transform:uppercase; color:var(--suave); margin:0 0 10px; }
+  h1 { font-size:26px; line-height:1.2; margin:0 0 8px; text-wrap:balance; }
+  .sub { color:var(--suave); font-size:16px; line-height:1.45; margin:0 0 18px; }
+  video { width:100%; border-radius:14px; background:#000; border:1px solid var(--linha); display:block; }
+  .botoes { display:flex; flex-direction:column; gap:12px; margin-top:20px; }
+  a.btn { display:block; text-align:center; text-decoration:none; font-weight:700; font-size:17px; padding:16px 20px; border-radius:12px; }
+  a.zap { background:var(--verde); color:var(--verde-escuro); }
+  a.teste { border:2px solid var(--verde); color:var(--verde); }
+  a.btn:focus-visible { outline:3px solid #fff; outline-offset:3px; }
 </style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBCG3MXK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main>
-  <h1>Geração Tech</h1>
-  <p>Toque no botão para ver o sistema completo pelo WhatsApp.</p>
-  <a id="zap" href="https://wa.me/554198069934?text=Fiz%20o%20cadastro%20e%20quero%20ver%20o%20sistema%20completo%20para%20assist%C3%AAncia%20t%C3%A9cnica.">Abrir o WhatsApp</a>
+  <p class="marca">Geração Tech</p>
+  <h1>Veja o sistema funcionando</h1>
+  <p class="sub">Um tour de poucos minutos pelas principais funções para assistência técnica.</p>
+  <video controls playsinline preload="metadata" src="https://ginfotecn.com/videos/tour-6min-com-voz.mp4"></video>
+  <div class="botoes">
+    <a class="btn zap" href="https://wa.me/554198069934?text=Fiz%20o%20cadastro%20e%20quero%20falar%20sobre%20o%20sistema%20para%20assist%C3%AAncia%20t%C3%A9cnica.">Falar com a gente no WhatsApp</a>
+    <a class="btn teste" href="https://wa.me/554198069934?text=Fiz%20o%20cadastro%20e%20quero%20liberar%20os%207%20dias%20gr%C3%A1tis%20do%20sistema%20para%20assist%C3%AAncia%20t%C3%A9cnica.">Quero testar 7 dias grátis</a>
+  </div>
 </main>
-<script>setTimeout(function () { location.href = document.getElementById("zap").href; }, 600);</script>
 </body>
 </html>
