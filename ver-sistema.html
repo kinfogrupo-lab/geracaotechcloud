@@ -31,9 +31,24 @@
   <p class="sub">Um tour de poucos minutos pelas principais funções para assistência técnica.</p>
   <video controls playsinline preload="metadata" src="https://ginfotecn.com/videos/tour-6min-com-voz.mp4"></video>
   <div class="botoes">
-    <a class="btn zap" href="https://wa.me/554198069934?text=Fiz%20o%20cadastro%20e%20quero%20falar%20sobre%20o%20sistema%20para%20assist%C3%AAncia%20t%C3%A9cnica.">Falar com a gente no WhatsApp</a>
+    <a class="btn zap" id="zap" href="https://wa.me/554198069934?text=Fiz%20o%20cadastro%20e%20quero%20falar%20sobre%20o%20sistema%20para%20assist%C3%AAncia%20t%C3%A9cnica.">Falar com a gente no WhatsApp</a>
     <a class="btn teste" href="https://wa.me/554198069934?text=Fiz%20o%20cadastro%20e%20quero%20liberar%20os%207%20dias%20gr%C3%A1tis%20do%20sistema%20para%20assist%C3%AAncia%20t%C3%A9cnica.">Quero testar 7 dias grátis</a>
   </div>
 </main>
+<script>
+(function(){
+  var v=document.querySelector('video'),b=document.getElementById('zap');
+  var base='https://wa.me/554198069934?text=';
+  var POUCO='Fiz o cadastro e quero falar sobre o sistema para assistência técnica.';
+  var VIU='Fiz o cadastro, vi o tour do sistema e quero falar sobre ele para assistência técnica.';
+  var vistos=0,ult=null;
+  function atualiza(){b.href=base+encodeURIComponent(v.duration&&vistos>=v.duration*0.5?VIU:POUCO);}
+  v.addEventListener('timeupdate',function(){
+    if(!v.paused&&!v.seeking){if(ult!==null){var d=v.currentTime-ult;if(d>0&&d<1.5)vistos+=d;}ult=v.currentTime;}else{ult=null;}
+    atualiza();
+  });
+  ['pause','seeking','seeked','waiting'].forEach(function(e){v.addEventListener(e,function(){ult=null;});});
+})();
+</script>
 </body>
 </html>
