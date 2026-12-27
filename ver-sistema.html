@@ -43,9 +43,28 @@
   var VIU='Fiz o cadastro, vi o tour do sistema e quero falar sobre ele para assistência técnica.';
   var vistos=0,ult=null;
   function atualiza(){b.href=base+encodeURIComponent(v.duration&&vistos>=v.duration*0.5?VIU:POUCO);}
+  // Registro de visualização (só números; sem nome nem telefone). Aviso vai para ginfotecn.com/t
+  var ID=Math.random().toString(36).slice(2,10),marcos={},lastSent=0,carregou=Date.now();
+  function avisa(e,extra){
+    try{var q='e='+e+'&v='+ID+'&s='+Math.round(vistos)+'&d='+Math.round(v.duration||0)+(extra||'');
+      var u='https://ginfotecn.com/t?'+q;
+      if(navigator.sendBeacon&&(e==='saiu')){ if(!navigator.sendBeacon(u)){(new Image()).src=u;} } else {(new Image()).src=u;}
+    }catch(x){}
+  }
+  avisa('abriu');
+  v.addEventListener('play',function(){if(!marcos.play){marcos.play=1;avisa('play');}});
+  function marcosDeProgresso(){
+    if(!v.duration)return;var p=vistos/v.duration*100;
+    [25,50,75,95].forEach(function(m){if(p>=m&&!marcos[m]){marcos[m]=1;avisa('p'+m);}});
+  }
+  function saiu(){if(vistos>0||marcos.play){avisa('saiu');}}
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')saiu();});
+  window.addEventListener('pagehide',saiu);
+  document.getElementById('zap').addEventListener('click',function(){avisa('zap');});
+  var teste=document.querySelector('a.teste');if(teste)teste.addEventListener('click',function(){avisa('teste');});
   v.addEventListener('timeupdate',function(){
     if(!v.paused&&!v.seeking){if(ult!==null){var d=v.currentTime-ult;if(d>0&&d<1.5)vistos+=d;}ult=v.currentTime;}else{ult=null;}
-    atualiza();
+    atualiza();marcosDeProgresso();
   });
   ['pause','seeking','seeked','waiting'].forEach(function(e){v.addEventListener(e,function(){ult=null;});});
 })();
