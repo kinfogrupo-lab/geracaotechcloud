@@ -416,5 +416,22 @@ var cp=''; try{var q2=new URLSearchParams(location.search);cp=q2.get('campanha')
   var alvo=document.getElementById('planos')||document.getElementById('sistema-gestao');
   if(alvo&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){gtEv('view_pricing');io.disconnect();}});},{threshold:.25});io.observe(alvo);}
 })();</script>
+<!-- gt-entrar-v1: botão Entrar visível em todas as telas -->
+<style>.gt-entrar{display:inline-flex!important;align-items:center;justify-content:center;white-space:nowrap;padding:8px 14px;border-radius:10px;border:1.5px solid #0ea5e9;background:#070d16;color:#fff!important;font:800 14px/1.2 Manrope,system-ui,sans-serif;text-decoration:none!important}
+.gt-par{display:flex;gap:8px;align-items:center}.gt-mob{display:none!important;margin-left:auto;margin-right:10px}.nav-links .gt-li{list-style:none}
+@media(max-width:900px){.gt-mob{display:inline-flex!important}.nav-links .gt-li{display:none}}
+.gt-entrar.solto{position:fixed;top:10px;right:10px;z-index:60}
+@media(max-width:480px){.top .w{gap:6px!important}.top .acts{gap:6px!important}.top .acts .btn.s,.gt-entrar{padding:8px 9px!important;font-size:12px!important}}</style>
+<script>(function(){var u="https://geracaotechcloud.com.br/entrar.html";
+function novo(){var a=document.createElement("a");a.href=u;a.textContent="Entrar";a.className="gt-entrar";return a}
+function par(a,alvo){var s=document.createElement("span");s.className="gt-par";alvo.parentNode.insertBefore(s,alvo);s.appendChild(a);s.appendChild(alvo)}
+function go(){var a,x,c;
+if((a=document.querySelector("header .topcta a.mini-signin"))){a.classList.add("gt-entrar");return}
+if((x=document.querySelector("header .acts"))){a=x.querySelector('a[href*="entrar.html"]')||novo();a.classList.add("gt-entrar");x.insertBefore(a,x.querySelector('a[href*="teste.html"]')||x.firstChild);return}
+if((c=document.querySelector("nav .nav-cta"))){var li=document.createElement("li");li.className="gt-li";li.appendChild(novo());var l=c.closest("li");l.parentNode.insertBefore(li,l);
+var h=document.querySelector("nav .hamburger, nav #hamburger, nav .nav-toggle, nav button");if(h){a=novo();a.className+=" gt-mob";h.parentNode.insertBefore(a,h)}return}
+if((c=document.querySelector("header .top > a.btn"))){par(novo(),c);return}
+a=novo();a.className+=" solto";document.body.appendChild(a)}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script>
 </body>
 </html>
