@@ -17,6 +17,7 @@
   .sub { color:var(--suave); font-size:16px; line-height:1.45; margin:0 0 18px; }
   video { width:100%; border-radius:14px; background:#000; border:1px solid var(--linha); display:block; }
   .botoes { display:flex; flex-direction:column; gap:12px; margin-top:20px; }
+  .botoes.topo { margin:0 0 16px; }
   a.btn { display:block; text-align:center; text-decoration:none; font-weight:700; font-size:17px; padding:16px 20px; border-radius:12px; }
   a.zap { background:var(--verde); color:var(--verde-escuro); }
   a.teste { border:2px solid var(--verde); color:var(--verde); }
@@ -28,10 +29,12 @@
 <main>
   <p class="marca">Geração Tech</p>
   <h1>Veja o sistema funcionando</h1>
-  <p class="sub">Um tour de poucos minutos pelas principais funções para assistência técnica.</p>
-  <video controls playsinline preload="metadata" src="https://ginfotecn.com/videos/tour-6min-com-voz.mp4"></video>
-  <div class="botoes">
+  <p class="sub">Veja em pouco mais de 1 minuto, ou fale direto com a gente.</p>
+  <div class="botoes topo">
     <a class="btn zap" id="zap" href="https://wa.me/554198069934?text=Fiz%20o%20cadastro%20e%20quero%20falar%20sobre%20o%20sistema%20para%20assist%C3%AAncia%20t%C3%A9cnica.">Falar com a gente no WhatsApp</a>
+  </div>
+  <video controls poster="https://ginfotecn.com/videos/tour-curto-capa.jpg" playsinline preload="metadata" src="https://ginfotecn.com/videos/tour-curto-com-voz.mp4"></video>
+  <div class="botoes">
     <a class="btn teste" href="https://wa.me/554198069934?text=Fiz%20o%20cadastro%20e%20quero%20liberar%20os%207%20dias%20gr%C3%A1tis%20do%20sistema%20para%20assist%C3%AAncia%20t%C3%A9cnica.">Quero testar 7 dias grátis</a>
   </div>
 </main>
